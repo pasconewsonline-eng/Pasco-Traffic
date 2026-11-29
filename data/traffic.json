@@ -1,13 +1,13 @@
 {
-  "generated": "2026-11-29T03:33:57.457463Z",
+  "generated": "2026-11-29T17:28:54.646841Z",
   "tomtom": [
     {
       "source": "TomTom",
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Grand Blvd",
-      "to": "Aspen St",
+      "from": "Aspen St",
+      "to": "Grand Blvd",
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
@@ -22,8 +22,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Aspen St",
-      "to": "Grand Blvd",
+      "from": "Grand Blvd",
+      "to": "Aspen St",
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
@@ -31,22 +31,6 @@
       "coords": [
         28.2361628496,
         -82.7220512048
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Road Closed",
-      "severity": "closure",
-      "desc": "Closed",
-      "from": "Meadow Dr",
-      "to": "Paige Dr",
-      "roadnums": "",
-      "roads": [],
-      "delay_sec": null,
-      "length_m": 131.6670675346,
-      "coords": [
-        28.325621205,
-        -82.6834729925
       ]
     },
     {
@@ -63,6 +47,22 @@
       "coords": [
         28.325625263,
         -82.6837814466
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Road Closed",
+      "severity": "closure",
+      "desc": "Closed",
+      "from": "Meadow Dr",
+      "to": "Paige Dr",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": null,
+      "length_m": 131.6670675346,
+      "coords": [
+        28.325621205,
+        -82.6834729925
       ]
     },
     {
@@ -150,22 +150,6 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Patrick Ave",
-      "to": "Hazel Ave",
-      "roadnums": "",
-      "roads": [],
-      "delay_sec": null,
-      "length_m": 203.3276144027,
-      "coords": [
-        28.3641015047,
-        -82.6436328009
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Road Closed",
-      "severity": "closure",
-      "desc": "Closed",
       "from": "Hazel Ave",
       "to": "Patrick Ave",
       "roadnums": "",
@@ -182,15 +166,15 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Central Pasco",
-      "to": "Sunterra Dr / Feldman Dr",
+      "from": "Patrick Ave",
+      "to": "Hazel Ave",
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
-      "length_m": 95.8155877869,
+      "length_m": 203.3276144027,
       "coords": [
-        28.2948401717,
-        -82.4935350433
+        28.3641015047,
+        -82.6436328009
       ]
     },
     {
@@ -207,6 +191,22 @@
       "coords": [
         28.2949112452,
         -82.4935082212
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Road Closed",
+      "severity": "closure",
+      "desc": "Closed",
+      "from": "Central Pasco",
+      "to": "Sunterra Dr / Feldman Dr",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": null,
+      "length_m": 95.8155877869,
+      "coords": [
+        28.2948401717,
+        -82.4935350433
       ]
     },
     {
@@ -275,6 +275,70 @@
     },
     {
       "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "moderate",
+      "desc": "Stopped traffic",
+      "from": "Central Pasco",
+      "to": "Preakness Blvd",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": 64,
+      "length_m": 19.817047958,
+      "coords": [
+        28.189247019,
+        -82.4366789177
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "moderate",
+      "desc": "Backed up traffic",
+      "from": "Livingston Rd",
+      "to": "Livingston Rd",
+      "roadnums": "FL-54",
+      "roads": [],
+      "delay_sec": 48,
+      "length_m": 232.4399715588,
+      "coords": [
+        28.1859478974,
+        -82.4341858044
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "minor",
+      "desc": "Slow traffic",
+      "from": "Central Pasco",
+      "to": "Livingston Rd",
+      "roadnums": "FL-54",
+      "roads": [],
+      "delay_sec": 65,
+      "length_m": 126.905205149,
+      "coords": [
+        28.1859934811,
+        -82.4282353237
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "Grand Cypress Dr",
+      "to": "Sun Vista Dr",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": 135,
+      "length_m": 164.0833740291,
+      "coords": [
+        28.189091433,
+        -82.3937166348
+      ]
+    },
+    {
+      "source": "TomTom",
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
@@ -303,6 +367,24 @@
       "coords": [
         28.2180016404,
         -82.3833592847
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "minor",
+      "desc": "Slow traffic",
+      "from": "FL-56 (I-75)",
+      "to": "FL-54/Exit 279 (I-75)",
+      "roadnums": "I-75 N",
+      "roads": [
+        "I-75"
+      ],
+      "delay_sec": 36,
+      "length_m": 1079.254903937,
+      "coords": [
+        28.2368655562,
+        -82.3541956261
       ]
     },
     {
@@ -467,6 +549,22 @@
     },
     {
       "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "20th St (5th Ave)",
+      "to": "US-301/Gall Blvd (5th Ave)",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": 175,
+      "length_m": 296.1271222713,
+      "coords": [
+        28.233857458,
+        -82.1809155359
+      ]
+    },
+    {
+      "source": "TomTom",
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
@@ -486,8 +584,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Melrose Ave",
-      "to": "Merrick Rd",
+      "from": "Merrick Rd",
+      "to": "Melrose Ave",
       "roadnums": "County Hwy-35A County Hwy-35 FL-35A",
       "roads": [],
       "delay_sec": null,
@@ -502,8 +600,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Merrick Rd",
-      "to": "Melrose Ave",
+      "from": "Melrose Ave",
+      "to": "Merrick Rd",
       "roadnums": "County Hwy-35A County Hwy-35 FL-35A",
       "roads": [],
       "delay_sec": null,
@@ -517,31 +615,37 @@
   "fhp": [
     {
       "source": "FHP",
-      "kind": "HIT AND RUN CRASH W/ INJURIES AND ROADBLOCK",
+      "kind": "Vehicle Crash",
       "severity": "reported",
-      "desc": "HIT AND RUN CRASH W/ INJURIES AND ROADBLOCK",
-      "location": "SEVEN SPRINGS BLVD x[SAN JOSE LOOP]    [NEW PORT RICHEY]",
-      "county": "PASCO",
-      "roads": [],
+      "desc": "Vehicle Crash",
+      "location": "I-75 NB [MM298]  x[MM298]    [BROOKSVILLE]",
+      "county": "HERNANDO",
+      "roads": [
+        "I-75"
+      ],
       "coords": [
-        28.2013617654809,
-        -82.6956708750014
+        28.4816988405797,
+        -82.2502150967651
       ]
     },
     {
       "source": "FHP",
-      "kind": "Vehicle Crash w/roadblock",
+      "kind": "Fatality",
       "severity": "reported",
-      "desc": "Vehicle Crash w/roadblock",
-      "location": "OLD LAKELAND HWY x[LYNBROOK DR]    [ZEPHYRHILLS]",
-      "county": "PASCO",
+      "desc": "Fatality",
+      "location": "CORTEZ BLVD x[CEDAR LN]    [BROOKSVILLE]",
+      "county": "HERNANDO",
       "roads": [],
       "coords": [
-        28.2555427448397,
-        -82.1462855419773
+        28.5358476416337,
+        -82.3382454491392
       ]
     }
   ],
-  "monitored_roads_active": [],
-  "overlap": []
+  "monitored_roads_active": [
+    "I-75"
+  ],
+  "overlap": [
+    "I-75"
+  ]
 }
