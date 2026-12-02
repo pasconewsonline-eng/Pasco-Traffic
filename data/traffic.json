@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-01T10:55:41.518828Z",
+  "generated": "2026-12-02T08:34:13.729009Z",
   "tomtom": [
     {
       "source": "TomTom",
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Grand Blvd",
-      "to": "Aspen St",
+      "from": "Aspen St",
+      "to": "Grand Blvd",
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
@@ -22,8 +22,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Aspen St",
-      "to": "Grand Blvd",
+      "from": "Grand Blvd",
+      "to": "Aspen St",
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
@@ -70,22 +70,6 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Regent Royal Ct",
-      "to": "Jermyn Loop",
-      "roadnums": "",
-      "roads": [],
-      "delay_sec": null,
-      "length_m": 104.4002288785,
-      "coords": [
-        28.2180016404,
-        -82.3833592847
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Road Closed",
-      "severity": "closure",
-      "desc": "Closed",
       "from": "Jermyn Loop",
       "to": "Regent Royal Ct",
       "roadnums": "",
@@ -102,15 +86,15 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Mansfield Blvd / Oakwood Preserve Dr",
-      "to": "Mansfield Blvd",
+      "from": "Regent Royal Ct",
+      "to": "Jermyn Loop",
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
-      "length_m": 232.9432402273,
+      "length_m": 104.4002288785,
       "coords": [
-        28.1887105197,
-        -82.3200376943
+        28.2180016404,
+        -82.3833592847
       ]
     },
     {
@@ -119,11 +103,27 @@
       "severity": "closure",
       "desc": "Closed",
       "from": "Curley Rd / Curley St",
-      "to": "Leonard Rd",
+      "to": "Wirt Rd",
       "roadnums": "County Hwy-579A",
       "roads": [],
       "delay_sec": null,
-      "length_m": 107.4078571863,
+      "length_m": 120.7772827883,
+      "coords": [
+        28.312117619,
+        -82.2743234649
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Road Closed",
+      "severity": "closure",
+      "desc": "Closed",
+      "from": "Wirt Rd",
+      "to": "Curley Rd / Curley St",
+      "roadnums": "County Hwy-579A",
+      "roads": [],
+      "delay_sec": null,
+      "length_m": 120.7772827883,
       "coords": [
         28.312117619,
         -82.2743234649
@@ -171,10 +171,10 @@
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
-      "length_m": 296.0601231868,
+      "length_m": 423.3701588838,
       "coords": [
-        28.2884216577,
-        -82.1828400209
+        28.2895267172,
+        -82.1836513891
       ]
     },
     {
@@ -187,26 +187,10 @@
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
-      "length_m": 296.0601231868,
+      "length_m": 984.5441504158,
       "coords": [
-        28.288262083,
-        -82.1827313914
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Road Closed",
-      "severity": "closure",
-      "desc": "Closed",
-      "from": "12th St",
-      "to": "12th St",
-      "roadnums": "",
-      "roads": [],
-      "delay_sec": null,
-      "length_m": 248.8344640785,
-      "coords": [
-        28.2501116989,
-        -82.1816880121
+        28.2843527229,
+        -82.1800666168
       ]
     },
     {
@@ -230,8 +214,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Melrose Ave",
-      "to": "Merrick Rd",
+      "from": "Merrick Rd",
+      "to": "Melrose Ave",
       "roadnums": "County Hwy-35A County Hwy-35 FL-35A",
       "roads": [],
       "delay_sec": null,
@@ -246,8 +230,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Merrick Rd",
-      "to": "Melrose Ave",
+      "from": "Melrose Ave",
+      "to": "Merrick Rd",
       "roadnums": "County Hwy-35A County Hwy-35 FL-35A",
       "roads": [],
       "delay_sec": null,
@@ -261,18 +245,22 @@
   "fhp": [
     {
       "source": "FHP",
-      "kind": "Vehicle Crash",
+      "kind": "VEHICLE CRASH W/INJURIES AND ROADBLOCK",
       "severity": "reported",
-      "desc": "Vehicle Crash",
-      "location": "COMMERCIAL WAY x[LAKE IN THE WOODS DR]    [SPRING HILL]",
-      "county": "HERNANDO",
-      "roads": [],
+      "desc": "VEHICLE CRASH W/INJURIES AND ROADBLOCK",
+      "location": "SR-54 x[GUNN HWY]    [ODESSA]",
+      "county": "PASCO",
+      "roads": [
+        "SR 54"
+      ],
       "coords": [
-        28.4921805797101,
-        -82.5988419973964
+        28.1938778612209,
+        -82.5924591170875
       ]
     }
   ],
-  "monitored_roads_active": [],
+  "monitored_roads_active": [
+    "SR 54"
+  ],
   "overlap": []
 }
