@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-02T08:34:13.729009Z",
+  "generated": "2026-12-03T11:03:56.945582Z",
   "tomtom": [
     {
       "source": "TomTom",
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Aspen St",
-      "to": "Grand Blvd",
+      "from": "Grand Blvd",
+      "to": "Aspen St",
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
@@ -22,8 +22,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Grand Blvd",
-      "to": "Aspen St",
+      "from": "Aspen St",
+      "to": "Grand Blvd",
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
@@ -47,6 +47,22 @@
       "coords": [
         28.329480944,
         -82.6641584054
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "FL-52 (US-41)",
+      "to": "CR-583/Ehren Cutoff (US-41)",
+      "roadnums": "FL-45 US-41 S",
+      "roads": [],
+      "delay_sec": 133,
+      "length_m": 581.0255035305,
+      "coords": [
+        28.2744031176,
+        -82.4820632354
       ]
     },
     {
@@ -166,15 +182,31 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
+      "from": "Gall Blvd",
+      "to": "US Highway 301",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": null,
+      "length_m": 80.7662300869,
+      "coords": [
+        28.2918548919,
+        -82.1875432744
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Road Closed",
+      "severity": "closure",
+      "desc": "Closed",
       "from": "CR-530/Otis Allen Rd (Wire Rd)",
       "to": "US-301/Gall Blvd (Wire Rd)",
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
-      "length_m": 423.3701588838,
+      "length_m": 503.9682158029,
       "coords": [
-        28.2895267172,
-        -82.1836513891
+        28.2900859591,
+        -82.1840644493
       ]
     },
     {
@@ -187,10 +219,10 @@
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
-      "length_m": 984.5441504158,
+      "length_m": 1285.0536393876,
       "coords": [
-        28.2843527229,
-        -82.1800666168
+        28.2840376207,
+        -82.1798574045
       ]
     },
     {
@@ -214,8 +246,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Merrick Rd",
-      "to": "Melrose Ave",
+      "from": "Melrose Ave",
+      "to": "Merrick Rd",
       "roadnums": "County Hwy-35A County Hwy-35 FL-35A",
       "roads": [],
       "delay_sec": null,
@@ -230,8 +262,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Melrose Ave",
-      "to": "Merrick Rd",
+      "from": "Merrick Rd",
+      "to": "Melrose Ave",
       "roadnums": "County Hwy-35A County Hwy-35 FL-35A",
       "roads": [],
       "delay_sec": null,
@@ -242,25 +274,7 @@
       ]
     }
   ],
-  "fhp": [
-    {
-      "source": "FHP",
-      "kind": "VEHICLE CRASH W/INJURIES AND ROADBLOCK",
-      "severity": "reported",
-      "desc": "VEHICLE CRASH W/INJURIES AND ROADBLOCK",
-      "location": "SR-54 x[GUNN HWY]    [ODESSA]",
-      "county": "PASCO",
-      "roads": [
-        "SR 54"
-      ],
-      "coords": [
-        28.1938778612209,
-        -82.5924591170875
-      ]
-    }
-  ],
-  "monitored_roads_active": [
-    "SR 54"
-  ],
+  "fhp": [],
+  "monitored_roads_active": [],
   "overlap": []
 }
