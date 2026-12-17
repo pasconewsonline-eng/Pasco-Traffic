@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T00:59:27.299938Z",
+  "generated": "2026-12-17T15:39:54.764405Z",
   "tomtom": [
     {
       "source": "TomTom",
@@ -15,22 +15,6 @@
       "coords": [
         28.1777778926,
         -82.752735676
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Road Closed",
-      "severity": "closure",
-      "desc": "Closed",
-      "from": "Aspen St",
-      "to": "Grand Blvd",
-      "roadnums": "",
-      "roads": [],
-      "delay_sec": null,
-      "length_m": 158.7983712618,
-      "coords": [
-        28.2361628496,
-        -82.7220512048
       ]
     },
     {
@@ -54,6 +38,74 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
+      "from": "Aspen St",
+      "to": "Grand Blvd",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": null,
+      "length_m": 158.7983712618,
+      "coords": [
+        28.2361628496,
+        -82.7220512048
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "minor",
+      "desc": "Slow traffic",
+      "from": "New Port Richey",
+      "to": "Madison St",
+      "roadnums": "FL-54",
+      "roads": [],
+      "delay_sec": 72,
+      "length_m": 157.5965365388,
+      "coords": [
+        28.2170306307,
+        -82.7140904085
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "moderate",
+      "desc": "Backed up traffic",
+      "from": "US Highway 19",
+      "to": "Hudson Ave",
+      "roadnums": "",
+      "roads": [
+        "US 19"
+      ],
+      "delay_sec": 153,
+      "length_m": 195.9097336507,
+      "coords": [
+        28.3644837827,
+        -82.6908074931
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "minor",
+      "desc": "Slow traffic",
+      "from": "Port Richey",
+      "to": "Little Rd",
+      "roadnums": "County Hwy-1",
+      "roads": [
+        "Little Road"
+      ],
+      "delay_sec": 51,
+      "length_m": 98.6999623212,
+      "coords": [
+        28.3311023276,
+        -82.6653949038
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Road Closed",
+      "severity": "closure",
+      "desc": "Closed",
       "from": "Teak St",
       "to": "Mango St",
       "roadnums": "",
@@ -63,6 +115,40 @@
       "coords": [
         28.329480944,
         -82.6641584054
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "moderate",
+      "desc": "Stopped traffic",
+      "from": "State Road 54",
+      "to": "State Road 54",
+      "roadnums": "FL-54",
+      "roads": [
+        "SR 54"
+      ],
+      "delay_sec": 74,
+      "length_m": 112.4899468203,
+      "coords": [
+        28.2060671439,
+        -82.6635777072
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "Hale Rd (US-41)",
+      "to": "FL-54 (US-41)",
+      "roadnums": "FL-45 US-41 S",
+      "roads": [],
+      "delay_sec": 204,
+      "length_m": 636.3768635424,
+      "coords": [
+        28.1936257187,
+        -82.4654496327
       ]
     },
     {
@@ -85,34 +171,16 @@
       "source": "TomTom",
       "kind": "Traffic Jam",
       "severity": "moderate",
-      "desc": "Stopped traffic",
-      "from": "State Road 54",
-      "to": "State Road 54 / Cypress Creek Rd",
-      "roadnums": "",
-      "roads": [
-        "SR 54"
-      ],
-      "delay_sec": 78,
-      "length_m": 147.6256764512,
-      "coords": [
-        28.1866264804,
-        -82.4030587688
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Road Closed",
-      "severity": "closure",
-      "desc": "Closed",
-      "from": "Regent Royal Ct",
-      "to": "Jermyn Loop",
-      "roadnums": "",
+      "desc": "Backed up traffic",
+      "from": "Central Pasco",
+      "to": "Livingston Rd",
+      "roadnums": "FL-54",
       "roads": [],
-      "delay_sec": null,
-      "length_m": 104.4002288785,
+      "delay_sec": 111,
+      "length_m": 126.905205149,
       "coords": [
-        28.2180016404,
-        -82.3833592847
+        28.1859934811,
+        -82.4282353237
       ]
     },
     {
@@ -133,18 +201,50 @@
     },
     {
       "source": "TomTom",
+      "kind": "Road Closed",
+      "severity": "closure",
+      "desc": "Closed",
+      "from": "Regent Royal Ct",
+      "to": "Jermyn Loop",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": null,
+      "length_m": 104.4002288785,
+      "coords": [
+        28.2180016404,
+        -82.3833592847
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "minor",
+      "desc": "Slow traffic",
+      "from": "Central Pasco",
+      "to": "Progress Pkwy",
+      "roadnums": "FL-54",
+      "roads": [],
+      "delay_sec": 64,
+      "length_m": 122.2285106294,
+      "coords": [
+        28.2330756414,
+        -82.3711136594
+      ]
+    },
+    {
+      "source": "TomTom",
       "kind": "Traffic Jam",
       "severity": "moderate",
       "desc": "Backed up traffic",
       "from": "Central Pasco",
-      "to": "Old Pasco Rd",
+      "to": "Northwood Palms Rd",
       "roadnums": "",
       "roads": [],
-      "delay_sec": 103,
-      "length_m": 202.7268426929,
+      "delay_sec": 70,
+      "length_m": 216.8347243815,
       "coords": [
-        28.2374154748,
-        -82.3673277214
+        28.1854623588,
+        -82.3684716836
       ]
     },
     {
@@ -156,7 +256,7 @@
       "to": "Northwood Palms Rd",
       "roadnums": "",
       "roads": [],
-      "delay_sec": 57,
+      "delay_sec": 64,
       "length_m": 227.5785419743,
       "coords": [
         28.1855898018,
@@ -172,7 +272,7 @@
       "to": "Bellamy Brothers Blvd",
       "roadnums": "FL-52",
       "roads": [],
-      "delay_sec": 78,
+      "delay_sec": 105,
       "length_m": 167.252086934,
       "coords": [
         28.3243699858,
@@ -264,22 +364,6 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Handcart Rd",
-      "to": "Wirt Rd",
-      "roadnums": "County Hwy-579A",
-      "roads": [],
-      "delay_sec": null,
-      "length_m": 2022.7417711729,
-      "coords": [
-        28.310065729,
-        -82.2615065291
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Road Closed",
-      "severity": "closure",
-      "desc": "Closed",
       "from": "Wirt Rd",
       "to": "Handcart Rd",
       "roadnums": "County Hwy-579A",
@@ -293,20 +377,18 @@
     },
     {
       "source": "TomTom",
-      "kind": "Traffic Jam",
-      "severity": "major",
-      "desc": "Stopped traffic",
-      "from": "Central Pasco",
-      "to": "Morris Bridge Rd",
-      "roadnums": "FL-56",
-      "roads": [
-        "Ridge Road"
-      ],
-      "delay_sec": 356,
-      "length_m": 216.169075331,
+      "kind": "Road Closed",
+      "severity": "closure",
+      "desc": "Closed",
+      "from": "Handcart Rd",
+      "to": "Wirt Rd",
+      "roadnums": "County Hwy-579A",
+      "roads": [],
+      "delay_sec": null,
+      "length_m": 2022.7417711729,
       "coords": [
-        28.1960852649,
-        -82.2490838781
+        28.310065729,
+        -82.2615065291
       ]
     },
     {
@@ -314,23 +396,23 @@
       "kind": "Traffic Jam",
       "severity": "major",
       "desc": "Stopped traffic",
-      "from": "Cross Creek Blvd (Morris Bridge Rd)",
-      "to": "FL-54 (Morris Bridge Rd)",
+      "from": "FL-54 (Morris Bridge Rd)",
+      "to": "FL-56 (Morris Bridge Rd)",
       "roadnums": "",
       "roads": [
         "Ridge Road"
       ],
-      "delay_sec": 439,
-      "length_m": 962.4298479956,
+      "delay_sec": 169,
+      "length_m": 400.7147802001,
       "coords": [
-        28.1959296889,
-        -82.2479962423
+        28.2101360383,
+        -82.2460757807
       ]
     },
     {
       "source": "TomTom",
       "kind": "Traffic Jam",
-      "severity": "major",
+      "severity": "moderate",
       "desc": "Stopped traffic",
       "from": "FL-56 (Morris Bridge Rd)",
       "to": "FL-54 (Morris Bridge Rd)",
@@ -338,29 +420,11 @@
       "roads": [
         "Ridge Road"
       ],
-      "delay_sec": 268,
-      "length_m": 864.3019411329,
+      "delay_sec": 105,
+      "length_m": 335.8683692781,
       "coords": [
-        28.2039360941,
-        -82.2460368886
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Traffic Jam",
-      "severity": "major",
-      "desc": "Stopped traffic",
-      "from": "US-301/Gall Blvd (FL-56)",
-      "to": "CR-579/Morris Bridge Rd (FL-56)",
-      "roadnums": "FL-56",
-      "roads": [
-        "Ridge Road"
-      ],
-      "delay_sec": 170,
-      "length_m": 237.3738177306,
-      "coords": [
-        28.1957500301,
-        -82.2460972383
+        28.2074243456,
+        -82.2459832444
       ]
     },
     {
@@ -384,15 +448,15 @@
       "kind": "Traffic Jam",
       "severity": "major",
       "desc": "Stopped traffic",
-      "from": "McIntosh Rd (US-301)",
-      "to": "CR-535/Chancey Rd (Gall Blvd/US-301)",
+      "from": "CR-535/Chancey Rd (Gall Blvd/US-301)",
+      "to": "FL-56 (Gall Blvd/US-301)",
       "roadnums": "US-301 S US-301 N",
       "roads": [],
-      "delay_sec": 375,
-      "length_m": 2454.2355738073,
+      "delay_sec": 201,
+      "length_m": 1115.9474475456,
       "coords": [
-        28.1930905711,
-        -82.2005949035
+        28.2018238383,
+        -82.1915585413
       ]
     },
     {
@@ -527,28 +591,32 @@
   "fhp": [
     {
       "source": "FHP",
-      "kind": "VEHICLE CRASH W/INJURIES AND ROADBLOCK",
+      "kind": "Hit and Run Crash",
       "severity": "reported",
-      "desc": "VEHICLE CRASH W/INJURIES AND ROADBLOCK",
-      "location": "LAND O LAKES BLVD x[LAKE FLOYD DR]    [LUTZ]",
+      "desc": "Hit and Run Crash",
+      "location": "COATS RD x[SR-54]    [ZEPHYRHILLS]",
       "county": "PASCO",
-      "roads": [],
+      "roads": [
+        "SR 54"
+      ],
       "coords": [
-        28.1806366622749,
-        -82.4654138677867
+        28.2299417654809,
+        -82.2132506770505
       ]
     },
     {
       "source": "FHP",
-      "kind": "Hit and Run Crash",
+      "kind": "Hit and Run Crash w/injuries",
       "severity": "reported",
-      "desc": "Hit and Run Crash",
-      "location": "3705 MCCLOUD ST   [NEW PORT RICHEY]",
+      "desc": "Hit and Run Crash w/injuries",
+      "location": "FENCEPOST DR x[SR-54]    [ODESSA]",
       "county": "PASCO",
-      "roads": [],
+      "roads": [
+        "SR 54"
+      ],
       "coords": [
-        28.2122392007027,
-        -82.6898543919494
+        28.1939133377251,
+        -82.5955459188502
       ]
     },
     {
@@ -556,60 +624,66 @@
       "kind": "Vehicle Crash",
       "severity": "reported",
       "desc": "Vehicle Crash",
-      "location": "28906 WESLEY CHAPEL BLVD   [WESLEY CHAPEL]",
+      "location": "SR-54 x[S BRANCH BLVD]    [ODESSA]",
       "county": "PASCO",
-      "roads": [],
+      "roads": [
+        "SR 54"
+      ],
       "coords": [
-        28.2395386341678,
-        -82.3381073082668
+        28.1862254896794,
+        -82.5517840851983
       ]
     },
     {
       "source": "FHP",
-      "kind": "VEHICLE CRASH W/INJURIES AND ROADBLOCK",
+      "kind": "Fire - Structure",
       "severity": "reported",
-      "desc": "VEHICLE CRASH W/INJURIES AND ROADBLOCK",
-      "location": "COTTON KEY LN x[HATCHBEND WAY]    [WESLEY CHAPEL]",
+      "desc": "Fire - Structure",
+      "location": "5430 BAYLEA AVE   [PORT RICHEY]",
       "county": "PASCO",
       "roads": [],
       "coords": [
-        28.209538440931,
-        -82.3695629247011
+        28.2697554765042,
+        -82.7247527459631
       ]
     },
     {
       "source": "FHP",
-      "kind": "VEHICLE CRASH W/INJURIES AND ROADBLOCK",
+      "kind": "Vehicle Crash",
       "severity": "reported",
-      "desc": "VEHICLE CRASH W/INJURIES AND ROADBLOCK",
-      "location": "2759 GALL BLVD   [ZEPHYRHILLS]",
+      "desc": "Vehicle Crash",
+      "location": "9717 LAND O LAKES BLVD   [LAND O LAKES]",
       "county": "PASCO",
       "roads": [],
       "coords": [
-        28.1984778348704,
-        -82.1950474778583
+        28.2983527580149,
+        -82.4941159736847
       ]
     },
     {
       "source": "FHP",
-      "kind": "Vehicle Crash w/injuries",
+      "kind": "Fatality",
       "severity": "reported",
-      "desc": "Vehicle Crash w/injuries",
-      "location": "US-19 x[BUENA VISTA LN]    [HOLIDAY]",
+      "desc": "Fatality",
+      "location": "US-19 x[SUNRAY DR]    [HOLIDAY]",
       "county": "PASCO",
       "roads": [
         "US 19"
       ],
       "coords": [
-        28.1846486341678,
-        -82.7401168099713
+        28.1978915854194,
+        -82.7395760235533
       ]
     }
   ],
   "monitored_roads_active": [
+    "Little Road",
     "Ridge Road",
     "SR 54",
     "US 19"
   ],
-  "overlap": []
+  "overlap": [
+    "SR 54",
+    "US 19"
+  ]
 }
