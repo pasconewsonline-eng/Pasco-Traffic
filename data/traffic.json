@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T02:43:12.760696Z",
+  "generated": "2026-12-19T14:53:59.025749Z",
   "tomtom": [
     {
       "source": "TomTom",
@@ -15,38 +15,6 @@
       "coords": [
         28.1777778926,
         -82.752735676
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Traffic Jam",
-      "severity": "moderate",
-      "desc": "Backed up traffic",
-      "from": "New Port Richey",
-      "to": "Darlington Rd",
-      "roadnums": "",
-      "roads": [],
-      "delay_sec": 82,
-      "length_m": 164.5198566414,
-      "coords": [
-        28.1938684697,
-        -82.7399120347
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Road Closed",
-      "severity": "closure",
-      "desc": "Closed",
-      "from": "Grand Blvd",
-      "to": "Aspen St",
-      "roadnums": "",
-      "roads": [],
-      "delay_sec": null,
-      "length_m": 158.7983712618,
-      "coords": [
-        28.2361628496,
-        -82.7220512048
       ]
     },
     {
@@ -67,18 +35,18 @@
     },
     {
       "source": "TomTom",
-      "kind": "Traffic Jam",
-      "severity": "minor",
-      "desc": "Slow traffic",
-      "from": "New Port Richey",
-      "to": "Congress St",
-      "roadnums": "County Hwy-524",
+      "kind": "Road Closed",
+      "severity": "closure",
+      "desc": "Closed",
+      "from": "Grand Blvd",
+      "to": "Aspen St",
+      "roadnums": "",
       "roads": [],
-      "delay_sec": 50,
-      "length_m": 139.8768034468,
+      "delay_sec": null,
+      "length_m": 158.7983712618,
       "coords": [
-        28.2805386612,
-        -82.7061121777
+        28.2361628496,
+        -82.7220512048
       ]
     },
     {
@@ -111,6 +79,22 @@
       "coords": [
         28.2160449143,
         -82.4598652735
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "minor",
+      "desc": "Slow traffic",
+      "from": "Central Pasco",
+      "to": "Livingston Rd",
+      "roadnums": "FL-54",
+      "roads": [],
+      "delay_sec": 63,
+      "length_m": 125.9781478669,
+      "coords": [
+        28.1860484476,
+        -82.4266648904
       ]
     },
     {
@@ -151,14 +135,30 @@
       "severity": "moderate",
       "desc": "Backed up traffic",
       "from": "Central Pasco",
-      "to": "Ancient Oaks Blvd",
-      "roadnums": "FL-56",
+      "to": "Old Pasco Rd",
+      "roadnums": "",
       "roads": [],
-      "delay_sec": 90,
-      "length_m": 206.0900241395,
+      "delay_sec": 93,
+      "length_m": 202.7268426929,
       "coords": [
-        28.1856005144,
-        -82.3624005034
+        28.2374154748,
+        -82.3673277214
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "moderate",
+      "desc": "Stopped traffic",
+      "from": "Central Pasco",
+      "to": "Bellamy Brothers Blvd",
+      "roadnums": "FL-52",
+      "roads": [],
+      "delay_sec": 81,
+      "length_m": 167.252086934,
+      "coords": [
+        28.3243699858,
+        -82.3590477422
       ]
     },
     {
@@ -166,8 +166,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Central Pasco",
-      "to": "Mansfield Blvd",
+      "from": "Mansfield Blvd",
+      "to": "Central Pasco",
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
@@ -182,8 +182,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Mansfield Blvd",
-      "to": "Central Pasco",
+      "from": "Central Pasco",
+      "to": "Mansfield Blvd",
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
@@ -212,17 +212,19 @@
     {
       "source": "TomTom",
       "kind": "Traffic Jam",
-      "severity": "major",
-      "desc": "Stopped traffic",
-      "from": "Commerce Dr",
-      "to": "Commerce Dr",
+      "severity": "moderate",
+      "desc": "Backed up traffic",
+      "from": "Central Pasco",
+      "to": "State Road 52",
       "roadnums": "",
-      "roads": [],
-      "delay_sec": 368,
-      "length_m": 114.9717239334,
+      "roads": [
+        "SR 52"
+      ],
+      "delay_sec": 65,
+      "length_m": 173.2083667039,
       "coords": [
-        28.3260731986,
-        -82.3172817245
+        28.3248621229,
+        -82.2969009593
       ]
     },
     {
@@ -310,38 +312,6 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "US-98 Byp (Dade City) (North) (US-301 Bus/US-301)",
-      "to": "FL-52/Meridian Ave (US-301 Bus/US-301)",
-      "roadnums": "US-301 Bus S FL-35 FL-700 US-301 Bus N US-98 Bus E US-98 Bus W",
-      "roads": [],
-      "delay_sec": null,
-      "length_m": 463.2037536854,
-      "coords": [
-        28.3663291415,
-        -82.1891110256
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Road Closed",
-      "severity": "closure",
-      "desc": "Closed",
-      "from": "FL-52/Meridian Ave (US-301 Bus/US-301)",
-      "to": "US-98 Byp (Dade City) (North) (US-301 Bus/US-301)",
-      "roadnums": "US-301 Bus S FL-35 FL-700 US-301 Bus N US-98 Bus E US-98 Bus W",
-      "roads": [],
-      "delay_sec": null,
-      "length_m": 463.2037536854,
-      "coords": [
-        28.3663291415,
-        -82.1891110256
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Road Closed",
-      "severity": "closure",
-      "desc": "Closed",
       "from": "Gall Blvd",
       "to": "US Highway 301",
       "roadnums": "",
@@ -379,10 +349,10 @@
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
-      "length_m": 674.5619235353,
+      "length_m": 621.2403697556,
       "coords": [
-        28.289841877,
-        -82.1838847413
+        28.2900444054,
+        -82.1840336039
       ]
     },
     {
@@ -415,6 +385,22 @@
       "coords": [
         28.2399420953,
         -82.1792539075
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "US Highway 98",
+      "to": "Old Lakeland Hwy",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": 164,
+      "length_m": 244.8901239746,
+      "coords": [
+        28.2992631737,
+        -82.1480987086
       ]
     },
     {
@@ -469,63 +455,20 @@
   "fhp": [
     {
       "source": "FHP",
-      "kind": "VEHICLE CRASH W/INJURIES AND ROADBLOCK",
+      "kind": "Fire - Vehicle",
       "severity": "reported",
-      "desc": "VEHICLE CRASH W/INJURIES AND ROADBLOCK",
-      "location": "CORTEZ BLVD x[MONDON HILL RD]    [BROOKSVILLE]",
+      "desc": "Fire - Vehicle",
+      "location": "12353 STRAIGHT ST   [BROOKSVILLE]",
       "county": "HERNANDO",
       "roads": [],
       "coords": [
-        28.5231662889767,
-        -82.3029230245829
-      ]
-    },
-    {
-      "source": "FHP",
-      "kind": "Vehicle Crash",
-      "severity": "reported",
-      "desc": "Vehicle Crash",
-      "location": "PROSPECT RD x[CLINTON AVE]    [DADE CITY]",
-      "county": "PASCO",
-      "roads": [],
-      "coords": [
-        28.331932345191,
-        -82.2369895837609
-      ]
-    },
-    {
-      "source": "FHP",
-      "kind": "Hit and Run Crash w/injuries",
-      "severity": "reported",
-      "desc": "Hit and Run Crash w/injuries",
-      "location": "SR-54 x[COURT ST]    [ZEPHYRHILLS]",
-      "county": "PASCO",
-      "roads": [
-        "SR 54"
-      ],
-      "coords": [
-        28.2301488142292,
-        -82.192774028553
-      ]
-    },
-    {
-      "source": "FHP",
-      "kind": "Vehicle Crash w/injuries",
-      "severity": "reported",
-      "desc": "Vehicle Crash w/injuries",
-      "location": "SR-54 x[REDLEAF DR]    [NEW PORT RICHEY]",
-      "county": "PASCO",
-      "roads": [
-        "SR 54"
-      ],
-      "coords": [
-        28.2170688274045,
-        -82.7216198274225
+        28.6052255028546,
+        -82.5026103030193
       ]
     }
   ],
   "monitored_roads_active": [
-    "SR 54"
+    "SR 52"
   ],
   "overlap": []
 }
