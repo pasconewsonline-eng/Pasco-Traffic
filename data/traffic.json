@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T01:35:45.492711Z",
+  "generated": "2026-12-25T16:19:38.601955Z",
   "tomtom": [
     {
       "source": "TomTom",
@@ -15,22 +15,6 @@
       "coords": [
         28.1777778926,
         -82.752735676
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Traffic Jam",
-      "severity": "moderate",
-      "desc": "Backed up traffic",
-      "from": "New Port Richey",
-      "to": "Darlington Rd",
-      "roadnums": "",
-      "roads": [],
-      "delay_sec": 81,
-      "length_m": 164.5198566414,
-      "coords": [
-        28.1938684697,
-        -82.7399120347
       ]
     },
     {
@@ -83,6 +67,24 @@
     },
     {
       "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "moderate",
+      "desc": "Stopped traffic",
+      "from": "State Road 54",
+      "to": "Meadowbrook Dr",
+      "roadnums": "",
+      "roads": [
+        "SR 54"
+      ],
+      "delay_sec": 89,
+      "length_m": 180.3672136589,
+      "coords": [
+        28.1938000622,
+        -82.533196868
+      ]
+    },
+    {
+      "source": "TomTom",
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
@@ -131,18 +133,18 @@
     },
     {
       "source": "TomTom",
-      "kind": "Road Closed",
-      "severity": "closure",
-      "desc": "Closed",
+      "kind": "Traffic Jam",
+      "severity": "moderate",
+      "desc": "Backed up traffic",
       "from": "Central Pasco",
-      "to": "Mansfield Blvd",
+      "to": "Northwood Palms Rd",
       "roadnums": "",
       "roads": [],
-      "delay_sec": null,
-      "length_m": 32.318529981,
+      "delay_sec": 99,
+      "length_m": 216.8347243815,
       "coords": [
-        28.1933936789,
-        -82.3300852492
+        28.1854623588,
+        -82.3684716836
       ]
     },
     {
@@ -166,6 +168,22 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
+      "from": "Central Pasco",
+      "to": "Mansfield Blvd",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": null,
+      "length_m": 32.318529981,
+      "coords": [
+        28.1933936789,
+        -82.3300852492
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Road Closed",
+      "severity": "closure",
+      "desc": "Closed",
       "from": "Elam Rd (Boyette Rd)",
       "to": "FL-54 (Boyette Rd)",
       "roadnums": "",
@@ -175,22 +193,6 @@
       "coords": [
         28.2753083501,
         -82.32022679
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Traffic Jam",
-      "severity": "major",
-      "desc": "Stopped traffic",
-      "from": "Darby Rd (Curley Rd/CR-577)",
-      "to": "FL-52 (Curley Rd/CR-577)",
-      "roadnums": "",
-      "roads": [],
-      "delay_sec": 158,
-      "length_m": 54.0228545466,
-      "coords": [
-        28.3322100424,
-        -82.2743355348
       ]
     },
     {
@@ -408,42 +410,27 @@
       "kind": "Vehicle Crash",
       "severity": "reported",
       "desc": "Vehicle Crash",
-      "location": "SR-54 x[BRUCE B DOWNS BLVD]    [WESLEY CHAPEL]",
+      "location": "I-75 NB [MM274]  x[MM274]    [WESLEY CHAPEL]",
       "county": "PASCO",
-      "roads": [
-        "SR 54"
-      ],
-      "coords": [
-        28.2362531313131,
-        -82.3500244403771
-      ]
-    },
-    {
-      "source": "FHP",
-      "kind": "Vehicle Crash w/injuries",
-      "severity": "reported",
-      "desc": "Vehicle Crash w/injuries",
-      "location": "I-75 SB [MM305]  x[MM305]    [BROOKSVILLE]",
-      "county": "HERNANDO",
       "roads": [
         "I-75"
       ],
       "coords": [
-        28.5749374615722,
-        -82.2221366514306
+        28.1766478480457,
+        -82.3915543209928
       ]
     },
     {
       "source": "FHP",
-      "kind": "Hit and Run Crash",
+      "kind": "Vehicle Crash",
       "severity": "reported",
-      "desc": "Hit and Run Crash",
-      "location": "SPRING HILL DR x[DELTONA BLVD]    [SPRING HILL]",
+      "desc": "Vehicle Crash",
+      "location": "COMMERCIAL WAY x[CORTEZ BLVD]    [SPRING HILL]",
       "county": "HERNANDO",
       "roads": [],
       "coords": [
-        28.452372551603,
-        -82.5872890317259
+        28.5187149099693,
+        -82.5711499164751
       ]
     }
   ],
