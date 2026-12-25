@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T16:19:38.601955Z",
+  "generated": "2026-12-25T21:27:36.470079Z",
   "tomtom": [
     {
       "source": "TomTom",
@@ -67,24 +67,6 @@
     },
     {
       "source": "TomTom",
-      "kind": "Traffic Jam",
-      "severity": "moderate",
-      "desc": "Stopped traffic",
-      "from": "State Road 54",
-      "to": "Meadowbrook Dr",
-      "roadnums": "",
-      "roads": [
-        "SR 54"
-      ],
-      "delay_sec": 89,
-      "length_m": 180.3672136589,
-      "coords": [
-        28.1938000622,
-        -82.533196868
-      ]
-    },
-    {
-      "source": "TomTom",
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
@@ -137,14 +119,30 @@
       "severity": "moderate",
       "desc": "Backed up traffic",
       "from": "Central Pasco",
-      "to": "Northwood Palms Rd",
+      "to": "Bellamy Brothers Blvd",
+      "roadnums": "FL-52",
+      "roads": [],
+      "delay_sec": 57,
+      "length_m": 167.252086934,
+      "coords": [
+        28.3243699858,
+        -82.3590477422
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "Saint Joe Rd",
+      "to": "Central Pasco",
       "roadnums": "",
       "roads": [],
-      "delay_sec": 99,
-      "length_m": 216.8347243815,
+      "delay_sec": 157,
+      "length_m": 237.7115979652,
       "coords": [
-        28.1854623588,
-        -82.3684716836
+        28.3810075254,
+        -82.3563856497
       ]
     },
     {
@@ -152,8 +150,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Mansfield Blvd",
-      "to": "Central Pasco",
+      "from": "Central Pasco",
+      "to": "Mansfield Blvd",
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
@@ -168,8 +166,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Central Pasco",
-      "to": "Mansfield Blvd",
+      "from": "Mansfield Blvd",
+      "to": "Central Pasco",
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
@@ -200,8 +198,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Curley Rd / Curley St",
-      "to": "Wirt Rd",
+      "from": "Wirt Rd",
+      "to": "Curley Rd / Curley St",
       "roadnums": "County Hwy-579A",
       "roads": [],
       "delay_sec": null,
@@ -216,8 +214,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Wirt Rd",
-      "to": "Curley Rd / Curley St",
+      "from": "Curley Rd / Curley St",
+      "to": "Wirt Rd",
       "roadnums": "County Hwy-579A",
       "roads": [],
       "delay_sec": null,
@@ -317,10 +315,10 @@
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
-      "length_m": 621.2403697556,
+      "length_m": 503.9682158029,
       "coords": [
-        28.2900444054,
-        -82.1840336039
+        28.2900859591,
+        -82.1840644493
       ]
     },
     {
@@ -333,10 +331,10 @@
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
-      "length_m": 1065.142207335,
+      "length_m": 910.5743061601,
       "coords": [
-        28.2850179111,
-        -82.1805145457
+        28.2869344003,
+        -82.1818355336
       ]
     },
     {
@@ -407,36 +405,35 @@
   "fhp": [
     {
       "source": "FHP",
-      "kind": "Vehicle Crash",
+      "kind": "VEHICLE CRASH W/INJURIES AND ROADBLOCK",
       "severity": "reported",
-      "desc": "Vehicle Crash",
-      "location": "I-75 NB [MM274]  x[MM274]    [WESLEY CHAPEL]",
+      "desc": "VEHICLE CRASH W/INJURIES AND ROADBLOCK",
+      "location": "FLORA AVE x[US-19]    [HOLIDAY]",
       "county": "PASCO",
       "roads": [
-        "I-75"
+        "US 19"
       ],
       "coords": [
-        28.1766478480457,
-        -82.3915543209928
+        28.1769047167325,
+        -82.7403487844766
       ]
     },
     {
       "source": "FHP",
-      "kind": "Vehicle Crash",
+      "kind": "Vehicle Crash w/injuries",
       "severity": "reported",
-      "desc": "Vehicle Crash",
-      "location": "COMMERCIAL WAY x[CORTEZ BLVD]    [SPRING HILL]",
-      "county": "HERNANDO",
+      "desc": "Vehicle Crash w/injuries",
+      "location": "20TH ST x[HENRY DR]    [ZEPHYRHILLS]",
+      "county": "PASCO",
       "roads": [],
       "coords": [
-        28.5187149099693,
-        -82.5711499164751
+        28.2482690206412,
+        -82.171595672647
       ]
     }
   ],
   "monitored_roads_active": [
-    "I-75",
-    "SR 54"
+    "US 19"
   ],
   "overlap": []
 }
