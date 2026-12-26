@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T19:43:41.114382Z",
+  "generated": "2026-12-26T23:05:36.314766Z",
   "tomtom": [
     {
       "source": "TomTom",
@@ -23,30 +23,50 @@
       "severity": "moderate",
       "desc": "Backed up traffic",
       "from": "New Port Richey",
-      "to": "Darlington Rd",
-      "roadnums": "",
-      "roads": [],
-      "delay_sec": 84,
-      "length_m": 164.5198566414,
+      "to": "Mile Stretch Dr",
+      "roadnums": "US-19 S",
+      "roads": [
+        "US 19"
+      ],
+      "delay_sec": 100,
+      "length_m": 130.738058939,
       "coords": [
-        28.1938684697,
-        -82.7399120347
+        28.1885522733,
+        -82.7400367574
       ]
     },
     {
       "source": "TomTom",
-      "kind": "Road Closed",
-      "severity": "closure",
-      "desc": "Closed",
-      "from": "Aspen St",
-      "to": "Grand Blvd",
+      "kind": "Traffic Jam",
+      "severity": "moderate",
+      "desc": "Backed up traffic",
+      "from": "New Port Richey",
+      "to": "Darlington Rd",
+      "roadnums": "US-19 S",
+      "roads": [
+        "US 19"
+      ],
+      "delay_sec": 113,
+      "length_m": 160.8409771858,
+      "coords": [
+        28.1961161437,
+        -82.739878507
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "moderate",
+      "desc": "Backed up traffic",
+      "from": "New Port Richey",
+      "to": "Darlington Rd",
       "roadnums": "",
       "roads": [],
-      "delay_sec": null,
-      "length_m": 158.7983712618,
+      "delay_sec": 106,
+      "length_m": 164.5198566414,
       "coords": [
-        28.2361628496,
-        -82.7220512048
+        28.1938684697,
+        -82.7399120347
       ]
     },
     {
@@ -67,20 +87,34 @@
     },
     {
       "source": "TomTom",
+      "kind": "Road Closed",
+      "severity": "closure",
+      "desc": "Closed",
+      "from": "Aspen St",
+      "to": "Grand Blvd",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": null,
+      "length_m": 158.7983712618,
+      "coords": [
+        28.2361628496,
+        -82.7220512048
+      ]
+    },
+    {
+      "source": "TomTom",
       "kind": "Traffic Jam",
       "severity": "moderate",
       "desc": "Backed up traffic",
-      "from": "Port Richey",
-      "to": "US Highway 19",
-      "roadnums": "",
-      "roads": [
-        "US 19"
-      ],
-      "delay_sec": 288,
-      "length_m": 151.2565837626,
+      "from": "New Port Richey",
+      "to": "Regency Park Blvd",
+      "roadnums": "County Hwy-524",
+      "roads": [],
+      "delay_sec": 105,
+      "length_m": 117.9521747299,
       "coords": [
-        28.2921727019,
-        -82.7112901822
+        28.2804971037,
+        -82.6980668918
       ]
     },
     {
@@ -119,18 +153,34 @@
       "source": "TomTom",
       "kind": "Traffic Jam",
       "severity": "moderate",
+      "desc": "Backed up traffic",
+      "from": "Central Pasco",
+      "to": "Livingston Rd",
+      "roadnums": "FL-54",
+      "roads": [],
+      "delay_sec": 119,
+      "length_m": 125.9781478669,
+      "coords": [
+        28.1860484476,
+        -82.4266648904
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
       "desc": "Stopped traffic",
-      "from": "State Road 54",
-      "to": "State Road 54 / Cypress Creek Rd",
+      "from": "Central Pasco",
+      "to": "State Road 54 / State Road 56",
       "roadnums": "",
       "roads": [
         "SR 54"
       ],
-      "delay_sec": 71,
-      "length_m": 147.6256764512,
+      "delay_sec": 334,
+      "length_m": 474.9856724044,
       "coords": [
-        28.1866264804,
-        -82.4030587688
+        28.1885965262,
+        -82.3960595444
       ]
     },
     {
@@ -139,16 +189,62 @@
       "severity": "major",
       "desc": "Stopped traffic",
       "from": "Grand Cypress Dr",
-      "to": "State Road 54 / State Road 56",
+      "to": "Grand Cypress Dr",
       "roadnums": "",
-      "roads": [
-        "SR 54"
-      ],
-      "delay_sec": 203,
-      "length_m": 286.639969782,
+      "roads": [],
+      "delay_sec": 363,
+      "length_m": 416.0278361236,
       "coords": [
-        28.1894615588,
-        -82.3962177947
+        28.1901160357,
+        -82.395040305
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "State Road 56",
+      "to": "Wesley Chapel Blvd",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": 551,
+      "length_m": 640.9165753843,
+      "coords": [
+        28.1879622088,
+        -82.393205674
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "Creek Grass Way",
+      "to": "State Road 56",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": 761,
+      "length_m": 639.8231781793,
+      "coords": [
+        28.1906511243,
+        -82.3929736629
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "Creek Grass Way",
+      "to": "Central Pasco",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": 171,
+      "length_m": 129.7610983699,
+      "coords": [
+        28.1900704537,
+        -82.3929267243
       ]
     },
     {
@@ -160,11 +256,11 @@
       "to": "Grand Cypress Dr",
       "roadnums": "",
       "roads": [],
-      "delay_sec": 151,
-      "length_m": 171.2191088573,
+      "delay_sec": 1009,
+      "length_m": 531.054922513,
       "coords": [
-        28.1872272647,
-        -82.3946956411
+        28.1855603237,
+        -82.3931198433
       ]
     },
     {
@@ -172,47 +268,31 @@
       "kind": "Traffic Jam",
       "severity": "major",
       "desc": "Stopped traffic",
-      "from": "Sierra Center Blvd",
-      "to": "Creek Grass Way",
-      "roadnums": "",
-      "roads": [],
-      "delay_sec": 244,
-      "length_m": 439.2202012092,
-      "coords": [
-        28.1927607197,
-        -82.3940277711
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Traffic Jam",
-      "severity": "moderate",
-      "desc": "Backed up traffic",
-      "from": "Wesley Chapel Blvd",
-      "to": "State Road 56",
-      "roadnums": "",
-      "roads": [],
-      "delay_sec": 233,
-      "length_m": 846.9973779014,
-      "coords": [
-        28.1884074725,
-        -82.392795296
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Traffic Jam",
-      "severity": "major",
-      "desc": "Stopped traffic",
-      "from": "Creek Grass Way",
+      "from": "Grand Cypress Dr",
       "to": "Grand Cypress Dr",
       "roadnums": "",
       "roads": [],
-      "delay_sec": 292,
-      "length_m": 286.9704611453,
+      "delay_sec": 351,
+      "length_m": 294.700853201,
       "coords": [
-        28.1876899668,
-        -82.3916245118
+        28.1931563197,
+        -82.3915306345
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "Grand Cypress Dr",
+      "to": "Creek Grass Way",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": 1077,
+      "length_m": 430.3452670896,
+      "coords": [
+        28.1896989263,
+        -82.389099212
       ]
     },
     {
@@ -253,64 +333,46 @@
       "severity": "moderate",
       "desc": "Backed up traffic",
       "from": "Central Pasco",
-      "to": "Progress Pkwy",
-      "roadnums": "FL-54",
+      "to": "Old Pasco Rd",
+      "roadnums": "",
       "roads": [],
-      "delay_sec": 96,
-      "length_m": 122.2285106294,
+      "delay_sec": 102,
+      "length_m": 202.7268426929,
       "coords": [
-        28.2330756414,
-        -82.3711136594
+        28.2374154748,
+        -82.3673277214
       ]
     },
     {
       "source": "TomTom",
       "kind": "Traffic Jam",
-      "severity": "moderate",
+      "severity": "major",
       "desc": "Stopped traffic",
       "from": "Central Pasco",
-      "to": "Lexington Oaks Blvd",
+      "to": "Old Pasco Rd",
       "roadnums": "",
       "roads": [],
-      "delay_sec": 73,
-      "length_m": 166.9643369346,
+      "delay_sec": 124,
+      "length_m": 110.4145390694,
       "coords": [
-        28.2342906412,
-        -82.3701051488
+        28.2380404158,
+        -82.3660214856
       ]
     },
     {
       "source": "TomTom",
       "kind": "Traffic Jam",
       "severity": "minor",
-      "desc": "Slow traffic",
-      "from": "Central Pasco",
-      "to": "Ancient Oaks Blvd",
-      "roadnums": "FL-56",
-      "roads": [],
-      "delay_sec": 81,
-      "length_m": 206.0900241395,
-      "coords": [
-        28.1856005144,
-        -82.3624005034
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Traffic Jam",
-      "severity": "moderate",
       "desc": "Backed up traffic",
-      "from": "State Road 52",
-      "to": "Bellamy Brothers Blvd / State Road 52",
-      "roadnums": "",
-      "roads": [
-        "SR 52"
-      ],
-      "delay_sec": 64,
-      "length_m": 163.8064669196,
+      "from": "Central Pasco",
+      "to": "Bellamy Brothers Blvd",
+      "roadnums": "FL-52",
+      "roads": [],
+      "delay_sec": 44,
+      "length_m": 167.252086934,
       "coords": [
-        28.3245121672,
-        -82.3568536952
+        28.3243699858,
+        -82.3590477422
       ]
     },
     {
@@ -322,43 +384,43 @@
       "to": "Central Pasco",
       "roadnums": "",
       "roads": [],
-      "delay_sec": 307,
-      "length_m": 259.2817268241,
+      "delay_sec": 261,
+      "length_m": 294.5706937119,
       "coords": [
-        28.381234142,
-        -82.3567933455
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Traffic Jam",
-      "severity": "major",
-      "desc": "Stopped traffic",
-      "from": "Williamsburg Dr",
-      "to": "Williamsburg Dr",
-      "roadnums": "",
-      "roads": [],
-      "delay_sec": 188,
-      "length_m": 196.4589933153,
-      "coords": [
-        28.1851807277,
-        -82.3511338845
+        28.3814218949,
+        -82.3570615664
       ]
     },
     {
       "source": "TomTom",
       "kind": "Traffic Jam",
       "severity": "moderate",
-      "desc": "Stopped traffic",
-      "from": "State Road 56 / The Shoppes at New Tampa",
-      "to": "The Shoppes at New Tampa",
+      "desc": "Backed up traffic",
+      "from": "Paseo Dr",
+      "to": "Bruce B Downs Blvd",
       "roadnums": "",
       "roads": [],
-      "delay_sec": 64,
-      "length_m": 31.7239267999,
+      "delay_sec": 192,
+      "length_m": 381.4897032991,
       "coords": [
-        28.1855240486,
-        -82.3504874721
+        28.1870543142,
+        -82.3495607689
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "minor",
+      "desc": "Slow traffic",
+      "from": "Central Pasco",
+      "to": "Mansfield Blvd",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": 74,
+      "length_m": 383.0819437651,
+      "coords": [
+        28.1960919874,
+        -82.3326078668
       ]
     },
     {
@@ -366,8 +428,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Mansfield Blvd",
-      "to": "Central Pasco",
+      "from": "Central Pasco",
+      "to": "Mansfield Blvd",
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
@@ -382,8 +444,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Central Pasco",
-      "to": "Mansfield Blvd",
+      "from": "Mansfield Blvd",
+      "to": "Central Pasco",
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
@@ -414,6 +476,22 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
+      "from": "Curley Rd / Curley St",
+      "to": "Wirt Rd",
+      "roadnums": "County Hwy-579A",
+      "roads": [],
+      "delay_sec": null,
+      "length_m": 120.7772827883,
+      "coords": [
+        28.312117619,
+        -82.2743234649
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Road Closed",
+      "severity": "closure",
+      "desc": "Closed",
       "from": "Wirt Rd",
       "to": "Curley Rd / Curley St",
       "roadnums": "County Hwy-579A",
@@ -430,15 +508,15 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Curley Rd / Curley St",
+      "from": "Handcart Rd",
       "to": "Wirt Rd",
       "roadnums": "County Hwy-579A",
       "roads": [],
       "delay_sec": null,
-      "length_m": 120.7772827883,
+      "length_m": 2022.7417711729,
       "coords": [
-        28.312117619,
-        -82.2743234649
+        28.310065729,
+        -82.2615065291
       ]
     },
     {
@@ -459,18 +537,20 @@
     },
     {
       "source": "TomTom",
-      "kind": "Road Closed",
-      "severity": "closure",
-      "desc": "Closed",
-      "from": "Handcart Rd",
-      "to": "Wirt Rd",
-      "roadnums": "County Hwy-579A",
-      "roads": [],
-      "delay_sec": null,
-      "length_m": 2022.7417711729,
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "FL-54 (Morris Bridge Rd)",
+      "to": "FL-56 (Morris Bridge Rd)",
+      "roadnums": "",
+      "roads": [
+        "Ridge Road"
+      ],
+      "delay_sec": 164,
+      "length_m": 360.7361887771,
       "coords": [
-        28.310065729,
-        -82.2615065291
+        28.2101360383,
+        -82.2460757807
       ]
     },
     {
@@ -531,10 +611,10 @@
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
-      "length_m": 503.9682158029,
+      "length_m": 674.5619235353,
       "coords": [
-        28.2900859591,
-        -82.1840644493
+        28.289841877,
+        -82.1838847413
       ]
     },
     {
@@ -621,26 +701,22 @@
   "fhp": [
     {
       "source": "FHP",
-      "kind": "Disabled Vehicle in Roadway",
+      "kind": "Fire - Vehicle",
       "severity": "reported",
-      "desc": "Disabled Vehicle in Roadway",
-      "location": "SR-52 x[CAVALIER CT]    [HUDSON]",
-      "county": "PASCO",
-      "roads": [
-        "SR 52"
-      ],
+      "desc": "Fire - Vehicle",
+      "location": "E DR M L KING JR BLVD x[JOSEPHINE ST]    [BROOKSVILLE]",
+      "county": "HERNANDO",
+      "roads": [],
       "coords": [
-        28.3374990338164,
-        -82.609752457421
+        28.5454727448397,
+        -82.383443248548
       ]
     }
   ],
   "monitored_roads_active": [
-    "SR 52",
+    "Ridge Road",
     "SR 54",
     "US 19"
   ],
-  "overlap": [
-    "SR 52"
-  ]
+  "overlap": []
 }
