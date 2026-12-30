@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T19:33:51.937813Z",
+  "generated": "2026-12-30T22:41:05.642796Z",
   "tomtom": [
     {
       "source": "TomTom",
@@ -51,24 +51,6 @@
     },
     {
       "source": "TomTom",
-      "kind": "Accident",
-      "severity": "unknown",
-      "desc": "Multi-vehicle accident; Left lane closed",
-      "from": "Seven Springs Blvd/Rowan Rd (FL-54)",
-      "to": "CR-1/Little Rd (FL-54)",
-      "roadnums": "FL-54",
-      "roads": [
-        "Little Road"
-      ],
-      "delay_sec": null,
-      "length_m": 80.7894607494,
-      "coords": [
-        28.2165331206,
-        -82.6837854699
-      ]
-    },
-    {
-      "source": "TomTom",
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
@@ -86,19 +68,53 @@
     {
       "source": "TomTom",
       "kind": "Traffic Jam",
-      "severity": "minor",
-      "desc": "Slow traffic",
-      "from": "New Port Richey",
-      "to": "State Road 54",
-      "roadnums": "",
+      "severity": "moderate",
+      "desc": "Backed up traffic",
+      "from": "FL-52/Exit 27 (FL-589)",
+      "to": "Ridge Rd (FL-589)",
+      "roadnums": "FL-589 S",
       "roads": [
-        "SR 54"
+        "Ridge Road"
       ],
-      "delay_sec": 82,
-      "length_m": 187.5851667449,
+      "delay_sec": 61,
+      "length_m": 1040.5907571654,
       "coords": [
-        28.1918138596,
-        -82.6142290846
+        28.307013427,
+        -82.5504863873
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "moderate",
+      "desc": "Backed up traffic",
+      "from": "County Line Rd (FL-597)",
+      "to": "US-41/Land O Lakes Blvd (Dale Mabry Hwy/FL-597)",
+      "roadnums": "FL-597",
+      "roads": [
+        "County Line Road"
+      ],
+      "delay_sec": 138,
+      "length_m": 952.4528638378,
+      "coords": [
+        28.1827976199,
+        -82.467686595
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "Rowland Pickert Ln",
+      "to": "Land O Lakes Blvd / N US Highway 41",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": 168,
+      "length_m": 257.5611864433,
+      "coords": [
+        28.1718179858,
+        -82.4626789108
       ]
     },
     {
@@ -120,17 +136,35 @@
     {
       "source": "TomTom",
       "kind": "Traffic Jam",
-      "severity": "minor",
+      "severity": "moderate",
       "desc": "Backed up traffic",
-      "from": "Livingston Rd (FL-54)",
-      "to": "FL-56 (FL-54)",
+      "from": "Livingston Rd",
+      "to": "Livingston Rd",
       "roadnums": "FL-54",
       "roads": [],
-      "delay_sec": 29,
-      "length_m": 94.6770441891,
+      "delay_sec": 48,
+      "length_m": 232.4399715588,
       "coords": [
-        28.1903896013,
-        -82.397273244
+        28.1859478974,
+        -82.4341858044
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "State Road 54",
+      "to": "State Road 54 / Cypress Creek Rd",
+      "roadnums": "",
+      "roads": [
+        "SR 54"
+      ],
+      "delay_sec": 277,
+      "length_m": 147.6256764512,
+      "coords": [
+        28.1866264804,
+        -82.4030587688
       ]
     },
     {
@@ -138,29 +172,59 @@
       "kind": "Traffic Jam",
       "severity": "moderate",
       "desc": "Backed up traffic",
-      "from": "Grand Cypress Dr",
-      "to": "State Road 54 / State Road 56",
+      "from": "Pondside Dr",
+      "to": "State Road 56",
       "roadnums": "",
-      "roads": [
-        "SR 54"
-      ],
-      "delay_sec": 165,
-      "length_m": 380.5487035034,
+      "roads": [],
+      "delay_sec": 130,
+      "length_m": 237.2836032582,
       "coords": [
-        28.1890994856,
-        -82.3961373284
+        28.1938764481,
+        -82.3951878265
       ]
     },
     {
       "source": "TomTom",
       "kind": "Traffic Jam",
-      "severity": "minor",
-      "desc": "Slow traffic",
+      "severity": "moderate",
+      "desc": "Stopped traffic",
+      "from": "Creek Grass Way",
+      "to": "Grand Cypress Dr",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": 54,
+      "length_m": 31.293322067,
+      "coords": [
+        28.1922376834,
+        -82.3931372777
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "Creek Grass Way",
+      "to": "State Road 56",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": 297,
+      "length_m": 273.4723075494,
+      "coords": [
+        28.191998918,
+        -82.3931265488
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "moderate",
+      "desc": "Backed up traffic",
       "from": "FL-56 exit [275]",
       "to": "State Road 56",
       "roadnums": "",
       "roads": [],
-      "delay_sec": 46,
+      "delay_sec": 61,
       "length_m": 233.1832299147,
       "coords": [
         28.1951224037,
@@ -202,17 +266,49 @@
     {
       "source": "TomTom",
       "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "FL-56 exit [275]",
+      "to": "FL-56 exit [275]",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": 179,
+      "length_m": 691.3056513596,
+      "coords": [
+        28.1974719944,
+        -82.3829837754
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "moderate",
+      "desc": "Stopped traffic",
+      "from": "Central Pasco",
+      "to": "Lexington Oaks Blvd",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": 67,
+      "length_m": 168.6251262656,
+      "coords": [
+        28.2357390524,
+        -82.3690201953
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
       "severity": "moderate",
       "desc": "Backed up traffic",
       "from": "Central Pasco",
       "to": "Old Pasco Rd",
       "roadnums": "",
       "roads": [],
-      "delay_sec": 112,
-      "length_m": 202.7268426929,
+      "delay_sec": 82,
+      "length_m": 110.4145390694,
       "coords": [
-        28.2374154748,
-        -82.3673277214
+        28.2380404158,
+        -82.3660214856
       ]
     },
     {
@@ -224,7 +320,7 @@
       "to": "Ancient Oaks Blvd",
       "roadnums": "FL-56",
       "roads": [],
-      "delay_sec": 89,
+      "delay_sec": 94,
       "length_m": 206.0900241395,
       "coords": [
         28.1856005144,
@@ -234,19 +330,101 @@
     {
       "source": "TomTom",
       "kind": "Traffic Jam",
+      "severity": "minor",
+      "desc": "Slow traffic",
+      "from": "I-275/Exit 57 (I-75)",
+      "to": "FL-54/Exit 279 (I-75)",
+      "roadnums": "I-75 N",
+      "roads": [
+        "I-75"
+      ],
+      "delay_sec": 208,
+      "length_m": 5643.821125749,
+      "coords": [
+        28.2070246621,
+        -82.3766121879
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "moderate",
+      "desc": "Stopped traffic",
+      "from": "Central Pasco",
+      "to": "Bellamy Brothers Blvd",
+      "roadnums": "FL-52",
+      "roads": [],
+      "delay_sec": 83,
+      "length_m": 167.252086934,
+      "coords": [
+        28.3243699858,
+        -82.3590477422
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
       "severity": "major",
       "desc": "Stopped traffic",
-      "from": "FL-56 (FL-54)",
+      "from": "CR-578/Saint Joe Rd (Bellamy Brothers Blvd/CR-581)",
+      "to": "FL-52 (Bellamy Brothers Blvd/CR-581)",
+      "roadnums": "County Hwy-581",
+      "roads": [],
+      "delay_sec": 137,
+      "length_m": 230.004477278,
+      "coords": [
+        28.3249573774,
+        -82.3578729346
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "moderate",
+      "desc": "Backed up traffic",
+      "from": "Pink Flamingo Ln",
+      "to": "Wesley Chapel Blvd",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": 120,
+      "length_m": 276.9305772398,
+      "coords": [
+        28.2383676166,
+        -82.3573606327
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "Old Pasco Rd (FL-54)",
       "to": "I-75 (FL-54)",
       "roadnums": "FL-54",
       "roads": [
         "I-75"
       ],
-      "delay_sec": 673,
-      "length_m": 1429.7666221707,
+      "delay_sec": 191,
+      "length_m": 621.0654560333,
       "coords": [
-        28.2381584179,
-        -82.3636034742
+        28.2372155786,
+        -82.3571125284
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "FL-56 (Bruce B Downs Blvd/CR-581)",
+      "to": "FL-54 (Bruce B Downs Blvd/CR-581)",
+      "roadnums": "County Hwy-581",
+      "roads": [],
+      "delay_sec": 135,
+      "length_m": 187.9672988539,
+      "coords": [
+        28.2356599641,
+        -82.3497592524
       ]
     },
     {
@@ -283,40 +461,6 @@
     },
     {
       "source": "TomTom",
-      "kind": "Traffic Jam",
-      "severity": "minor",
-      "desc": "Heavy traffic",
-      "from": "FL-52/Exit 285 (I-75)",
-      "to": "FL-54/Exit 279 (I-75)",
-      "roadnums": "I-75 S",
-      "roads": [
-        "I-75"
-      ],
-      "delay_sec": 63,
-      "length_m": 3560.8490191628,
-      "coords": [
-        28.2581824073,
-        -82.3375873878
-      ]
-    },
-    {
-      "source": "TomTom",
-      "kind": "Traffic Jam",
-      "severity": "minor",
-      "desc": "Slow traffic",
-      "from": "Hueland Pond Blvd",
-      "to": "State Road 56",
-      "roadnums": "",
-      "roads": [],
-      "delay_sec": 67,
-      "length_m": 294.0484880464,
-      "coords": [
-        28.1972600562,
-        -82.3292001203
-      ]
-    },
-    {
-      "source": "TomTom",
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
@@ -329,6 +473,22 @@
       "coords": [
         28.2753083501,
         -82.32022679
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "moderate",
+      "desc": "Backed up traffic",
+      "from": "Central Pasco",
+      "to": "Boyette Rd",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": 73,
+      "length_m": 189.7650728047,
+      "coords": [
+        28.2733074239,
+        -82.3204386845
       ]
     },
     {
@@ -365,18 +525,18 @@
     },
     {
       "source": "TomTom",
-      "kind": "Road Closed",
-      "severity": "closure",
-      "desc": "Closed",
-      "from": "Wirt Rd",
-      "to": "Handcart Rd",
-      "roadnums": "County Hwy-579A",
+      "kind": "Traffic Jam",
+      "severity": "moderate",
+      "desc": "Backed up traffic",
+      "from": "Central Pasco",
+      "to": "Curley St",
+      "roadnums": "FL-52",
       "roads": [],
-      "delay_sec": null,
-      "length_m": 2022.7417711729,
+      "delay_sec": 65,
+      "length_m": 254.957190784,
       "coords": [
-        28.3100523724,
-        -82.2601466491
+        28.3247884132,
+        -82.2739881888
       ]
     },
     {
@@ -397,20 +557,70 @@
     },
     {
       "source": "TomTom",
+      "kind": "Road Closed",
+      "severity": "closure",
+      "desc": "Closed",
+      "from": "Wirt Rd",
+      "to": "Handcart Rd",
+      "roadnums": "County Hwy-579A",
+      "roads": [],
+      "delay_sec": null,
+      "length_m": 2022.7417711729,
+      "coords": [
+        28.3100523724,
+        -82.2601466491
+      ]
+    },
+    {
+      "source": "TomTom",
       "kind": "Traffic Jam",
       "severity": "moderate",
-      "desc": "Backed up traffic",
-      "from": "Central Pasco",
-      "to": "Morris Bridge Rd",
-      "roadnums": "FL-56",
+      "desc": "Stopped traffic",
+      "from": "FL-54 (Morris Bridge Rd)",
+      "to": "FL-56 (Morris Bridge Rd)",
+      "roadnums": "",
       "roads": [
         "Ridge Road"
       ],
-      "delay_sec": 66,
-      "length_m": 216.169075331,
+      "delay_sec": 109,
+      "length_m": 220.7939220043,
       "coords": [
-        28.1960852649,
-        -82.2490838781
+        28.208667558,
+        -82.2460248187
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "FL-56 (Morris Bridge Rd)",
+      "to": "FL-54 (Morris Bridge Rd)",
+      "roadnums": "",
+      "roads": [
+        "Ridge Road"
+      ],
+      "delay_sec": 215,
+      "length_m": 406.0108504964,
+      "coords": [
+        28.206418523,
+        -82.2459416702
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "moderate",
+      "desc": "Backed up traffic",
+      "from": "Dean Dairy Rd (Eiland Blvd/CR-54)",
+      "to": "Handcart Rd (Eiland Blvd/CR-54)",
+      "roadnums": "County Hwy-54",
+      "roads": [],
+      "delay_sec": 172,
+      "length_m": 1433.43224523,
+      "coords": [
+        28.2490455113,
+        -82.2377206996
       ]
     },
     {
@@ -427,6 +637,56 @@
       "coords": [
         28.2309365642,
         -82.2091524913
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "Althea Ln",
+      "to": "Eiland Blvd",
+      "roadnums": "",
+      "roads": [],
+      "delay_sec": 276,
+      "length_m": 375.6548236275,
+      "coords": [
+        28.2468903624,
+        -82.2089593723
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "McIntosh Rd (US-301)",
+      "to": "FL-56 (Gall Blvd/US-301)",
+      "roadnums": "US-301 S US-301 N",
+      "roads": [],
+      "delay_sec": 155,
+      "length_m": 908.9844885292,
+      "coords": [
+        28.1892697732,
+        -82.2043218329
+      ]
+    },
+    {
+      "source": "TomTom",
+      "kind": "Traffic Jam",
+      "severity": "major",
+      "desc": "Stopped traffic",
+      "from": "CR-579/Morris Bridge Rd (FL-56)",
+      "to": "US-301/Gall Blvd (FL-56)",
+      "roadnums": "FL-56",
+      "roads": [
+        "Ridge Road"
+      ],
+      "delay_sec": 128,
+      "length_m": 348.5538786166,
+      "coords": [
+        28.1937155499,
+        -82.2025931492
       ]
     },
     {
@@ -530,8 +790,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Melrose Ave",
-      "to": "Merrick Rd",
+      "from": "Merrick Rd",
+      "to": "Melrose Ave",
       "roadnums": "County Hwy-35A County Hwy-35 FL-35A",
       "roads": [],
       "delay_sec": null,
@@ -546,8 +806,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Merrick Rd",
-      "to": "Melrose Ave",
+      "from": "Melrose Ave",
+      "to": "Merrick Rd",
       "roadnums": "County Hwy-35A County Hwy-35 FL-35A",
       "roads": [],
       "delay_sec": null,
@@ -561,40 +821,99 @@
   "fhp": [
     {
       "source": "FHP",
-      "kind": "VEHICLE CRASH W/INJURIES AND ROADBLOCK",
+      "kind": "Vehicle Crash w/injuries",
       "severity": "reported",
-      "desc": "VEHICLE CRASH W/INJURIES AND ROADBLOCK",
-      "location": "SR-54 x[OLD COUNTY ROAD 54]    [NEW PORT RICHEY]",
+      "desc": "Vehicle Crash w/injuries",
+      "location": "US-19 x[HUDSON AVE]    [HUDSON]",
       "county": "PASCO",
       "roads": [
-        "SR 54"
+        "US 19"
       ],
       "coords": [
-        28.2163533377251,
-        -82.6834746372303
+        28.3640537373737,
+        -82.6932677892985
       ]
     },
     {
       "source": "FHP",
-      "kind": "VEHICLE CRASH W/INJURIES AND ROADBLOCK",
+      "kind": "Vehicle Crash w/roadblock",
       "severity": "reported",
-      "desc": "VEHICLE CRASH W/INJURIES AND ROADBLOCK",
-      "location": "GRAND BLVD x[SR-54]    [NEW PORT RICHEY]",
+      "desc": "Vehicle Crash w/roadblock",
+      "location": "ROWAN RD x[BROADMOOR DR]    [NEW PORT RICHEY]",
+      "county": "PASCO",
+      "roads": [],
+      "coords": [
+        28.2333770619236,
+        -82.6930374442308
+      ]
+    },
+    {
+      "source": "FHP",
+      "kind": "Vehicle Crash",
+      "severity": "reported",
+      "desc": "Vehicle Crash",
+      "location": "SR-589 SB [MM26]  x[MM26]    [LAND O LAKES]",
       "county": "PASCO",
       "roads": [
+        "Suncoast Parkway"
+      ],
+      "coords": [
+        28.2944980544576,
+        -82.5507121199208
+      ]
+    },
+    {
+      "source": "FHP",
+      "kind": "Vehicle Crash w/injuries",
+      "severity": "reported",
+      "desc": "Vehicle Crash w/injuries",
+      "location": "US-19 x[FLORA AVE]    [HOLIDAY]",
+      "county": "PASCO",
+      "roads": [
+        "US 19"
+      ],
+      "coords": [
+        28.1771774352218,
+        -82.7403451511172
+      ]
+    },
+    {
+      "source": "FHP",
+      "kind": "Vehicle Crash w/roadblock",
+      "severity": "reported",
+      "desc": "Vehicle Crash w/roadblock",
+      "location": "FORT KING RD x[COVINGTON RD]    [DADE CITY]",
+      "county": "PASCO",
+      "roads": [],
+      "coords": [
+        28.3067366490997,
+        -82.2044165930834
+      ]
+    },
+    {
+      "source": "FHP",
+      "kind": "Vehicle Crash",
+      "severity": "reported",
+      "desc": "Vehicle Crash",
+      "location": "US-19 x[SR-54]    [NEW PORT RICHEY]",
+      "county": "PASCO",
+      "roads": [
+        "US 19",
         "SR 54"
       ],
       "coords": [
-        28.2171084145806,
-        -82.7229933909377
+        28.216773544137,
+        -82.7371785327712
       ]
     }
   ],
   "monitored_roads_active": [
+    "County Line Road",
     "I-75",
-    "Little Road",
     "Ridge Road",
-    "SR 54"
+    "SR 54",
+    "Suncoast Parkway",
+    "US 19"
   ],
   "overlap": [
     "SR 54"
