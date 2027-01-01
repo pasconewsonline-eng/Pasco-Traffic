@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T03:16:37.583019Z",
+  "generated": "2027-01-01T17:10:30.867920Z",
   "tomtom": [
     {
       "source": "TomTom",
@@ -118,8 +118,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Central Pasco",
-      "to": "Mansfield Blvd",
+      "from": "Mansfield Blvd",
+      "to": "Central Pasco",
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
@@ -134,8 +134,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Mansfield Blvd",
-      "to": "Central Pasco",
+      "from": "Central Pasco",
+      "to": "Mansfield Blvd",
       "roadnums": "",
       "roads": [],
       "delay_sec": null,
@@ -166,8 +166,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Wirt Rd",
-      "to": "Curley Rd / Curley St",
+      "from": "Curley Rd / Curley St",
+      "to": "Wirt Rd",
       "roadnums": "County Hwy-579A",
       "roads": [],
       "delay_sec": null,
@@ -182,8 +182,8 @@
       "kind": "Road Closed",
       "severity": "closure",
       "desc": "Closed",
-      "from": "Curley Rd / Curley St",
-      "to": "Wirt Rd",
+      "from": "Wirt Rd",
+      "to": "Curley Rd / Curley St",
       "roadnums": "County Hwy-579A",
       "roads": [],
       "delay_sec": null,
@@ -373,51 +373,74 @@
   "fhp": [
     {
       "source": "FHP",
-      "kind": "Vehicle Crash w/injuries",
+      "kind": "Hit and Run Crash",
       "severity": "reported",
-      "desc": "Vehicle Crash w/injuries",
-      "location": "US-19 x[BONITA RD]    [HOLIDAY]",
+      "desc": "Hit and Run Crash",
+      "location": "TIMBER GREENS BLVD x[RIVER CROSSING BLVD]    [NEW PORT RICHEY]",
       "county": "PASCO",
-      "roads": [
-        "US 19"
-      ],
-      "coords": [
-        28.1880519455424,
-        -82.7400033172387
-      ]
-    },
-    {
-      "source": "FHP",
-      "kind": "Vehicle Crash w/injuries",
-      "severity": "reported",
-      "desc": "Vehicle Crash w/injuries",
-      "location": "I-75 SB [MM279]  x[MM279]    [WESLEY CHAPEL]",
-      "county": "PASCO",
-      "roads": [
-        "I-75"
-      ],
-      "coords": [
-        28.2396327580149,
-        -82.3522794666946
-      ]
-    },
-    {
-      "source": "FHP",
-      "kind": "Fatality",
-      "severity": "reported",
-      "desc": "Fatality",
-      "location": "HEXAM RD x[SUNSHINE GROVE RD]    [BROOKSVILLE]",
-      "county": "HERNANDO",
       "roads": [],
       "coords": [
-        28.5846615722442,
-        -82.5007185976315
+        28.2473027580149,
+        -82.655251351044
+      ]
+    },
+    {
+      "source": "FHP",
+      "kind": "Hit and Run Crash",
+      "severity": "reported",
+      "desc": "Hit and Run Crash",
+      "location": "1900 PARADISE LAKES BLVD x[BRINSON RD]    [LUTZ]",
+      "county": "PASCO",
+      "roads": [],
+      "coords": [
+        28.1853539174352,
+        -82.4671671078341
+      ]
+    },
+    {
+      "source": "FHP",
+      "kind": "Vehicle Crash",
+      "severity": "reported",
+      "desc": "Vehicle Crash",
+      "location": "GALL BLVD [NOF]  x[KOSSIK RD]    [ZEPHYRHILLS]",
+      "county": "PASCO",
+      "roads": [],
+      "coords": [
+        28.2736521519543,
+        -82.1880879200511
+      ]
+    },
+    {
+      "source": "FHP",
+      "kind": "Vehicle Crash w/roadblock",
+      "severity": "reported",
+      "desc": "Vehicle Crash w/roadblock",
+      "location": "SR-54 x[LAND O LAKES BLVD]    [LUTZ]",
+      "county": "PASCO",
+      "roads": [
+        "SR 54"
+      ],
+      "coords": [
+        28.1914333509003,
+        -82.4655015667261
+      ]
+    },
+    {
+      "source": "FHP",
+      "kind": "HIT AND RUN CRASH W/ INJURIES AND ROADBLOCK",
+      "severity": "reported",
+      "desc": "HIT AND RUN CRASH W/ INJURIES AND ROADBLOCK",
+      "location": "9801 LAMANTIN DR   [PORT RICHEY]",
+      "county": "PASCO",
+      "roads": [],
+      "coords": [
+        28.2998907992973,
+        -82.7091599362632
       ]
     }
   ],
   "monitored_roads_active": [
-    "I-75",
-    "US 19"
+    "SR 54"
   ],
   "overlap": []
 }
